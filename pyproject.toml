@@ -38,7 +38,7 @@ requires = ["hatchling>=1.8.0", "hatch-vcs", "hatch-fancy-pypi-readme"]
 build-backend = "hatchling.build"
 
 [dependency-groups]
-tests = ["pytest==9.2.0", "syrupy==7.0.2"]
+tests = ["pytest==9.2.0", "syrupy==7.0.3"]
 linting = ["ruff==0.17.6"]
 type_check = [
     "mypy==2.4.1",
